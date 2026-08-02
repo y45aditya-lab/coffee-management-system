@@ -1,0 +1,24 @@
+# Dependencies
+**/node_modules/
+
+# Environment variables
+**/.env
+
+# Build files
+dist/
+build/
+
+# IDE
+.vscode/
+
+# AI editor folders
+**/.claude/
+**/.windsurf/
+**/.agents/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
